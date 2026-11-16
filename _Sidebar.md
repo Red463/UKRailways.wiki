@@ -41,6 +41,7 @@
 - [Station Speakers](Station-Speakers)
 - [Tickets](Tickets)
 - [Ticket Barriers](Ticket-Barriers)
+- [Automatic Doors](Automatic-Doors)
 
 **Roads and trackside**
 
