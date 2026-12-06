@@ -1,6 +1,6 @@
 # Create: UK Railways player guide
 
-Start with [Your first UK railway](Getting-Started). This guide covers **1.0.0-rc.6**, a release candidate for Minecraft 1.21.1, NeoForge and Create 6.0.10.
+Start with [Your first UK railway](Getting-Started). This guide covers **1.0.0-rc.7**, a release candidate for Minecraft 1.21.1, NeoForge and Create 6.0.10.
 
 Create retains train movement authority. Some station details are decorative; each feature guide explains its actual interactions. Use [Crafting](Crafting) for recipes and the [catalogue](Block-and-Item-Catalogue) to look up every shipped block/item ID.
 
@@ -14,6 +14,7 @@ Create retains train movement authority. Some station details are decorative; ea
 ## Track and signalling
 
 - [UK Concrete Track](UK-Concrete-Track)
+- [Decorative Track Overlays](Decorative-Track-Overlays)
 - [Railway Ballast](Railway-Ballast)
 - [Signals](Signals)
 - [Semaphores](Semaphores)
@@ -33,6 +34,7 @@ Create retains train movement authority. Some station details are decorative; ea
 ## Stations and passengers
 
 - [Station Construction](Station-Construction)
+- [Pedestrian Footbridges](Pedestrian-Footbridges)
 - [Canopy Building](Canopy-Building)
 - [Tactile Paving](Tactile-Paving)
 - [Station Signs](Station-Signs)

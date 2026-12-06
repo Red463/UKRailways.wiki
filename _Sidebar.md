@@ -12,6 +12,7 @@
 **Track and signalling**
 
 - [UK Concrete Track](UK-Concrete-Track)
+- [Decorative Track Overlays](Decorative-Track-Overlays)
 - [Railway Ballast](Railway-Ballast)
 - [Signals](Signals)
 - [Semaphores](Semaphores)
@@ -31,6 +32,7 @@
 **Stations and passengers**
 
 - [Station Construction](Station-Construction)
+- [Pedestrian Footbridges](Pedestrian-Footbridges)
 - [Canopy Building](Canopy-Building)
 - [Tactile Paving](Tactile-Paving)
 - [Station Signs](Station-Signs)
